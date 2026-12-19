@@ -1,0 +1,6 @@
+trait,F,p,eta_squared,p_fdr
+Agreeableness,6.1011,0.0001,0.0108,0.0002
+Conscientiousness,5.0994,0.0004,0.0091,0.0007
+Extraversion,3.2561,0.0113,0.0058,0.0141
+Neuroticism,1.3242,0.2585,0.0024,0.2585
+Openness,15.2474,0.0,0.0266,0.0

@@ -1,0 +1,6 @@
+trait,mean_Female,mean_Male,welch_t,p,hedges_g,g_ci_low,g_ci_high,p_fdr,magnitude
+Agreeableness,4.7762,4.3764,10.0868,0.0,0.4471,0.3618,0.5325,0.0,small
+Conscientiousness,4.3226,4.1585,3.953,0.0001,0.171,0.0865,0.2556,0.0001,negligible
+Extraversion,4.2098,3.9689,5.0956,0.0,0.2268,0.1421,0.3115,0.0,small
+Neuroticism,3.2814,2.9501,6.5623,0.0,0.2783,0.1935,0.3631,0.0,small
+Openness,4.5624,4.6971,-3.9097,0.0001,-0.168,-0.2526,-0.0835,0.0001,negligible
