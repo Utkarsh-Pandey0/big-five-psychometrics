@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+# Raw data is downloaded on first run; it is not redistributed here
+data/*.csv
